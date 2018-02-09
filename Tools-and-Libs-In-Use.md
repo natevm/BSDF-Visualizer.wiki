@@ -3,3 +3,4 @@
 
 ## Tools
  * JSHint: http://jshint.com/
+ * Exuberant Ctags: http://ctags.sourceforge.net/
