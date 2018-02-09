@@ -1,4 +1,4 @@
 ## Libs
 * GLTF: https://github.com/KhronosGroup/glTF
  * PBR in GLTF: https://github.com/KhronosGroup/glTF/blob/master/specification/2.0/README.md#materials
- * What's new in GLTF 2.0 (includes discussion of PBR materials): https://youtu.be/jLNtjujPhzY?t=51m18s (51:18)
+ * What's new in GLTF 2.0 (includes discussion of PBR materials): https://youtu.be/jLNtjujPhzY?t=51m18s (skip to 51:18)
