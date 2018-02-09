@@ -1,6 +1,6 @@
-##1. Libraries
- a. TWGL: https://twgljs.org/
- b. glMatrix: http://glmatrix.net/
+## Libraries
+ 1. TWGL: https://twgljs.org/
+ 2. glMatrix: http://glmatrix.net/
 
-##2. Tools
- a.JSHint: http://jshint.com/
+## Tools
+ 1. JSHint: http://jshint.com/
