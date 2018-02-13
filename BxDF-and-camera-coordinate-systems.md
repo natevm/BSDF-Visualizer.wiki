@@ -1,9 +1,27 @@
-PBRT considers +z to be both the normal direction and the "up" direction when defining a spherical coordinate system for BRDFs. (You can think of the BRDF's coordinate system as being the same as that of the tangent space that exists at the relevant point on the geometry being rendered.) 
+PBRT considers +z ( a.k.a. the unit vector _k_ ) to be both the normal direction and the "up" direction when defining a spherical coordinate system for BRDFs. (You can think of the BRDF's coordinate system as being the same as that of the tangent space that exists at the relevant point on the geometry being rendered.) 
 
 But by default, we would like our camera to view the BRDF from the side. See the following diagram, where the blue axes represent camera space: 
 
-TODO: put image here
+![Camera coords vs BRDF coordinate system](images/camera_coords_vs_pbrt.PNG)
 
+Observe:
+* _i_ in world space is _i_ in camera space. 
+* _j_ in world space is _k_ in camera space. 
+* _k_ in world space is _j_ in camera space.
+
+Therefore our starting view matrix (a.k.a. world-to-camera matrix) will look like this: 
 <!---
-![Camera coords vs BRDF coordinate system](doc/images/camera_coords_vs_pbrt.PNG)
--->
+\[\left(
+  \begin{array}{ccc|c}
+    |         & |         & |         & \\
+    \hat{i} & \hat{j} & \hat{k} & -\mathbf{t}\\
+    |         & |         & |         & \\
+    \hline
+              & 0         &           & 1
+  \end{array}
+\right)
+\]
+--->
+![Default View Matrix](images/default_view_mat.png)
+
+Where **t** is the translation of the camera. 
