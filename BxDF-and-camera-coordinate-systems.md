@@ -2,7 +2,7 @@ PBRT considers +z ( a.k.a. the unit vector _k_ ) to be both the normal direction
 
 But by default, we would like our camera to view the BRDF from the side. See the following diagram, where the blue axes represent camera space: 
 
-![Camera coords vs BRDF coordinate system](images/camera_coords_vs_pbrt.PNG)
+![images/camera_coords_vs_pbrt.PNG](images/camera_coords_vs_pbrt.PNG)
 
 Observe:
 * _i_ in world space is _i_ in camera space. 
@@ -22,6 +22,6 @@ Therefore our starting view matrix (a.k.a. world-to-camera matrix) will look lik
 \right)
 \]
 --->
-![Default View Matrix](images/default_view_mat.png)
+![images/default_view_mat.png](images/default_view_mat.png)
 
 Where **t** is the translation of the camera. 
