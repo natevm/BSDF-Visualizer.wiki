@@ -26,6 +26,7 @@ Therefore our starting view matrix (a.k.a. world-to-camera matrix) will look lik
 Where **t** is the translation of the camera. 
 
 Here is a numerical representation of our matrix:
+
 ![images/default_view_mat_numeric.png](images/default_view_mat_numeric.png)
 
 Using the [glMatrix library](http://glmatrix.net/), this is represented as the following in code:
