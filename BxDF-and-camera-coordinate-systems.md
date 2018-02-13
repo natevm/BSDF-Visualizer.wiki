@@ -19,9 +19,23 @@ Therefore our starting view matrix (a.k.a. world-to-camera matrix) will look lik
     \hline
               & 0         &           & 1
   \end{array}
-\right)
-\]
+\right) 
 --->
 ![images/default_view_mat.png](images/default_view_mat.png)
 
 Where **t** is the translation of the camera. 
+
+Here is a numerical representation of our matrix:
+
+![images/default_view_mat_numeric.png](images/default_view_mat_numeric.png)
+
+Using the [glMatrix library](http://glmatrix.net/), this is represented as the following in code:
+
+```javascript
+[1,    0,    0,    0,
+ 0,    0,    1,    0,
+ 0,    1,    0,    0,
+ -t_x, -t_y, -t_z, 1]
+```
+
+Note that the matrix is "transposed" due to the column-major representation of matrices in WebGL. 
