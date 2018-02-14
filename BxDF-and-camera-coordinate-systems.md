@@ -4,7 +4,15 @@ But by default, we would like our camera to view the BRDF from the side. See the
 
 ![images/camera_coords_vs_pbrt.PNG](images/camera_coords_vs_pbrt.PNG)
 
-Observe:
+(The above image comes from [the PBRT textbook](http://www.pbrt.org/), 3rd edition, chapter 5.5.2, figure 5.14.)
+
+In the above coordinate system, the following are true:
+```
+x = sin(θ)cos(ϕ)
+y = sin(θ)sin(ϕ)
+z = cos(θ)
+```
+Furthermore, observe:
 * _i_ in world space is _i_ in camera space. 
 * _j_ in world space is _k_ in camera space. 
 * _k_ in world space is _j_ in camera space.
@@ -14,7 +22,7 @@ Therefore our starting view matrix (a.k.a. world-to-camera matrix) will look lik
 \[\left(
   \begin{array}{ccc|c}
     |         & |         & |         & \\
-    \hat{i} & \hat{j} & \hat{k} & -\mathbf{t}\\
+    \hat{i} & \hat{k} & \hat{j} & -\mathbf{t}\\
     |         & |         & |         & \\
     \hline
               & 0         &           & 1
@@ -26,6 +34,17 @@ Therefore our starting view matrix (a.k.a. world-to-camera matrix) will look lik
 Where **t** is the translation of the camera. 
 
 Here is a numerical representation of our matrix:
+<---
+\left(
+  \begin{array}{ccc|c}
+    1         & 0         & 0         & -t_x \\
+    0         & 0         & 1         & -t_y \\
+    0         & 1         & 0         & -t_z \\
+    \hline
+              & 0         &           & 1
+  \end{array}
+\right)
+-->
 
 ![images/default_view_mat_numeric.png](images/default_view_mat_numeric.png)
 
