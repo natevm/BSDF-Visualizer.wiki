@@ -22,7 +22,7 @@ Therefore our starting view matrix (a.k.a. world-to-camera matrix) will look lik
 \[\left(
   \begin{array}{ccc|c}
     |         & |         & |         & \\
-    \hat{i} & \hat{j} & \hat{k} & -\mathbf{t}\\
+    \hat{i} & \hat{k} & \hat{j} & -\mathbf{t}\\
     |         & |         & |         & \\
     \hline
               & 0         &           & 1
@@ -34,6 +34,17 @@ Therefore our starting view matrix (a.k.a. world-to-camera matrix) will look lik
 Where **t** is the translation of the camera. 
 
 Here is a numerical representation of our matrix:
+<---
+\left(
+  \begin{array}{ccc|c}
+    1         & 0         & 0         & -t_x \\
+    0         & 0         & 1         & -t_y \\
+    0         & 1         & 0         & -t_z \\
+    \hline
+              & 0         &           & 1
+  \end{array}
+\right)
+-->
 
 ![images/default_view_mat_numeric.png](images/default_view_mat_numeric.png)
 
