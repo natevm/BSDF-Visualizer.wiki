@@ -34,7 +34,7 @@ Therefore our starting view matrix (a.k.a. world-to-camera matrix) will look lik
 Where **t** is the translation of the camera. 
 
 Here is a numerical representation of our matrix:
-<---
+<!---
 \left(
   \begin{array}{ccc|c}
     1         & 0         & 0         & -t_x \\
