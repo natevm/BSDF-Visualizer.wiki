@@ -7,7 +7,7 @@
 
 * Make your animation framerate independent.
 
-* **DO NOT USE** setInterval, setTimeout. Instead use requestAnimationFrame.
+* :warning: **DO NOT USE** setInterval, setTimeout. Instead use requestAnimationFrame.
 
 ## [Drawing Multiple Things](https://webgl2fundamentals.org/webgl/lessons/webgl-drawing-multiple-things.html)
 
