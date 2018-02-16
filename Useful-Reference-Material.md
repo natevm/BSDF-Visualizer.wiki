@@ -1,0 +1,1 @@
+* [glTF-WebGL-PBR](https://github.com/KhronosGroup/glTF-WebGL-PBR): In addition to code for a working demo and docs, it also educates you about commonly used BRDFs, e.g. the diffiuse model with Disney.
