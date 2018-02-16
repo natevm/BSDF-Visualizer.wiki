@@ -1,3 +1,8 @@
+## [WebGL2 from WebGL 1](https://webgl2fundamentals.org/webgl/lessons/webgl1-to-webgl2.html) 
+ * :warning: `#version 300 es` _**has to be the first line of your shader. NO COMMENTS! NO BLANK LINES!**_ :warning: 
+ * :warning: _**You can’t even have a newline between the <script> HTML tag and**_  `#version 300 es` :warning:
+
+
 ## [Animation](https://webgl2fundamentals.org/webgl/lessons/webgl-animation.html)
 
 * Make your animation framerate independent.
