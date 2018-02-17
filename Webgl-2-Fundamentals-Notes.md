@@ -33,7 +33,7 @@
 
     * So it contains several buffer objects that tell you about vertex positions, colors, texcoords, indices, normals, etc.
 
-    * [Tutorial on vertex array object.](https://webgl2fundamentals.org/webgl/lessons/webgl1-to-webgl2.html#Vertex-Array-Objects)
+    * [Tutorial on vertex array object.](https://webgl2fundamentals.org/webgl/lessons/webgl1-to-webgl2.html) Scroll down to the "Vertex Array Object" section.
 
 ## [Fundamentals](https://webgl2fundamentals.org/webgl/lessons/webgl-fundamentals.html)
 
