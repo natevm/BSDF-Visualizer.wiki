@@ -1,3 +1,9 @@
+## Standards
+* [GLTF](https://github.com/KhronosGroup/glTF): 
+  * [PBR in GLTF spec](https://github.com/KhronosGroup/glTF/blob/master/specification/2.0/README.md#materials) and [for WebGL](https://github.com/KhronosGroup/glTF-WebGL-PBR)
+  * What's new in GLTF 2.0 (includes discussion of PBR materials): https://youtu.be/jLNtjujPhzY?t=51m18s (skip to 51:18)
+  * [Blender GLTF exporter](https://github.com/KhronosGroup/glTF-Blender-Exporter/blob/master/docs/user.md)
+
 ## Libraries
  * glMatrix: http://glmatrix.net/
 
