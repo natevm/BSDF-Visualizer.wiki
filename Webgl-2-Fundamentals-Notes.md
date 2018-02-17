@@ -33,6 +33,8 @@
 
     * So it contains several buffer objects that tell you about vertex positions, colors, texcoords, indices, normals, etc.
 
+    * [Tutorial on vertex array object.](https://webgl2fundamentals.org/webgl/lessons/webgl1-to-webgl2.html#Vertex-Array-Objects)
+
 ## [Fundamentals](https://webgl2fundamentals.org/webgl/lessons/webgl-fundamentals.html)
 
 * The default values for an attribute are (0, 0, 0, 1). If you don’t set values in the attribute, they will assume the default value. This tutorial just sets the x and y values, and the z and w values assume (0, 1). Saves memory in the buffer?
