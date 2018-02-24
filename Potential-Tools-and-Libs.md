@@ -8,8 +8,7 @@
   * If we don't use require.js, is there an equivalent to this somewhere else? 
 
 ## Tools
-* Spector.js - WebGL debugger, browser extension: https://spector.babylonjs.com/
 * Firefox has a shader editor but as of Feb 2018 it does not yet support WebGL 2
 
 ## Languages
- * TypeScript (makes JavaScript suck less by, among other things, 
+ * TypeScript (makes JavaScript suck less by, among other things, having optional type annotations)
