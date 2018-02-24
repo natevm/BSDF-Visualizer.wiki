@@ -11,4 +11,4 @@
 * Firefox has a shader editor but as of Feb 2018 it does not yet support WebGL 2
 
 ## Languages
- * TypeScript (makes JavaScript suck less by, among other things, having optional type annotations)
+ * TypeScript (makes JavaScript suck less by, among other things, having optional type annotations). Compiles to JavaScript. 
