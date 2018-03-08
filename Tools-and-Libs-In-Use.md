@@ -10,7 +10,11 @@
 
 ## Tools
  * JSHint: http://jshint.com/
+   * Can be used with Syntastic for Vim 
  * Spector.js - WebGL debugger, browser extension: https://spector.babylonjs.com/
- * Exuberant Ctags: http://ctags.sourceforge.net/
+ * Universal Ctags (much better JS / ES6 support than Exuberant Ctags): https://github.com/universal-ctags
+ * [Tern](http://ternjs.net/)
+   * Can be used with [deoplete-ternjs](http://ternjs.net/) for Vim
  * Babylon JS sandbox: http://sandbox.babylonjs.com/
    * Can be used to test GLTF load. Also maybe some PBR features / IBL or at least environment mapping? 
+ * [vim-javascript](https://github.com/pangloss/vim-javascript) for vim users. 
