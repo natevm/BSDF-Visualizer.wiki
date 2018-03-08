@@ -15,7 +15,7 @@
  * [Spector.js](https://spector.babylonjs.com/) WebGL debugger, browser extension
  * [Universal Ctags](https://github.com/universal-ctags) (much better JS / ES6 support than Exuberant Ctags): 
  * [Tern](http://ternjs.net/) code analysis tool
-   * Can be used with [deoplete-ternjs](https://github.com/carlitux/deoplete-ternjs) for Vim
+   * Can be used with [deoplete-ternjs](https://github.com/carlitux/deoplete-ternjs) for Vim, which in turn depends on [deoplete](https://github.com/Shougo/deoplete.nvim)
  * [Babylon JS sandbox](http://sandbox.babylonjs.com/) 
    * Can be used to test GLTF load. Also maybe some PBR features / IBL or at least environment mapping? 
  * [vim-javascript](https://github.com/pangloss/vim-javascript) for vim users. 
