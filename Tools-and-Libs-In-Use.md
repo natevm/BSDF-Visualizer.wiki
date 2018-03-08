@@ -6,15 +6,16 @@
     * [Tutorial for end-users](https://github.com/KhronosGroup/glTF-Blender-Exporter/blob/master/docs/user.md)
 
 ## Libraries
- * glMatrix: http://glmatrix.net/
+ * [glMatrix](http://glmatrix.net/) linear algebra library
+ * jQuery 
 
 ## Tools
- * JSHint: http://jshint.com/
+ * [JSHint](http://jshint.com/) syntax checking
    * Can be used with Syntastic for Vim 
- * Spector.js - WebGL debugger, browser extension: https://spector.babylonjs.com/
- * Universal Ctags (much better JS / ES6 support than Exuberant Ctags): https://github.com/universal-ctags
+ * [Spector.js](https://spector.babylonjs.com/) WebGL debugger, browser extension
+ * [Universal Ctags](https://github.com/universal-ctags) (much better JS / ES6 support than Exuberant Ctags): 
  * [Tern](http://ternjs.net/) code analysis tool
    * Can be used with [deoplete-ternjs](http://ternjs.net/) for Vim
- * Babylon JS sandbox: http://sandbox.babylonjs.com/
+ * [Babylon JS sandbox](http://sandbox.babylonjs.com/) 
    * Can be used to test GLTF load. Also maybe some PBR features / IBL or at least environment mapping? 
  * [vim-javascript](https://github.com/pangloss/vim-javascript) for vim users. 
