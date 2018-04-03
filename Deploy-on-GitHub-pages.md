@@ -1,0 +1,1 @@
+We could make testing easier if we deploy to GitHub pages, and we could even automate this process. See the following link: https://fedoramagazine.org/continuous-deployment-github-python/
